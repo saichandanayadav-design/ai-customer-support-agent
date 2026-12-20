@@ -1,0 +1,337 @@
+message,intent,split
+forgot my password,access,train
+"Hello, forgot my password please",access,train
+"Support, forgot my password. Can you help?",access,train
+forgot my password — need guidance,access,train
+how to reset my password,access,train
+"Hello, how to reset my password please",access,train
+"Support, how to reset my password. Can you help?",access,train
+how to reset my password — need guidance,access,train
+cannot sign in to my account,access,train
+"Hello, cannot sign in to my account please",access,train
+"Support, cannot sign in to my account. Can you help?",access,train
+cannot sign in to my account — need guidance,access,train
+where is the password reset link,access,train
+"Hello, where is the password reset link please",access,train
+"Support, where is the password reset link. Can you help?",access,train
+where is the password reset link — need guidance,access,train
+forgot my login credentials,access,train
+"Hello, forgot my login credentials please",access,train
+"Support, forgot my login credentials. Can you help?",access,train
+forgot my login credentials — need guidance,access,train
+my login is locked,access,train
+"Hello, my login is locked please",access,train
+"Support, my login is locked. Can you help?",access,train
+my login is locked — need guidance,access,train
+my password expired,access,train
+"Hello, my password expired please",access,train
+"Support, my password expired. Can you help?",access,train
+my password expired — need guidance,access,train
+change my account password,access,train
+"Hello, change my account password please",access,train
+"Support, change my account password. Can you help?",access,train
+change my account password — need guidance,access,train
+login page rejects my email,access,train
+"Hello, login page rejects my email please",access,train
+"Support, login page rejects my email. Can you help?",access,train
+login page rejects my email — need guidance,access,train
+need login help,access,train
+"Hello, need login help please",access,train
+"Support, need login help. Can you help?",access,train
+need login help — need guidance,access,train
+cannot log in,access,train
+"Hello, cannot log in please",access,train
+"Support, cannot log in. Can you help?",access,train
+cannot log in — need guidance,access,train
+reset link never arrived,access,train
+"Hello, reset link never arrived please",access,train
+"Support, reset link never arrived. Can you help?",access,train
+reset link never arrived — need guidance,access,train
+where can I download my invoice,billing,train
+"Hello, where can I download my invoice please",billing,train
+"Support, where can I download my invoice. Can you help?",billing,train
+where can I download my invoice — need guidance,billing,train
+need a billing receipt,billing,train
+"Hello, need a billing receipt please",billing,train
+"Support, need a billing receipt. Can you help?",billing,train
+need a billing receipt — need guidance,billing,train
+view previous invoices,billing,train
+"Hello, view previous invoices please",billing,train
+"Support, view previous invoices. Can you help?",billing,train
+view previous invoices — need guidance,billing,train
+how to get a payment receipt,billing,train
+"Hello, how to get a payment receipt please",billing,train
+"Support, how to get a payment receipt. Can you help?",billing,train
+how to get a payment receipt — need guidance,billing,train
+bill was charged twice,billing,train
+"Hello, bill was charged twice please",billing,train
+"Support, bill was charged twice. Can you help?",billing,train
+bill was charged twice — need guidance,billing,train
+incorrect invoice amount,billing,train
+"Hello, incorrect invoice amount please",billing,train
+"Support, incorrect invoice amount. Can you help?",billing,train
+incorrect invoice amount — need guidance,billing,train
+where is the billing history,billing,train
+"Hello, where is the billing history please",billing,train
+"Support, where is the billing history. Can you help?",billing,train
+where is the billing history — need guidance,billing,train
+download a copy of my receipt,billing,train
+"Hello, download a copy of my receipt please",billing,train
+"Support, download a copy of my receipt. Can you help?",billing,train
+download a copy of my receipt — need guidance,billing,train
+refund my subscription charge,billing,train
+"Hello, refund my subscription charge please",billing,train
+"Support, refund my subscription charge. Can you help?",billing,train
+refund my subscription charge — need guidance,billing,train
+how to find my invoices,billing,train
+"Hello, how to find my invoices please",billing,train
+"Support, how to find my invoices. Can you help?",billing,train
+how to find my invoices — need guidance,billing,train
+payment receipt missing,billing,train
+"Hello, payment receipt missing please",billing,train
+"Support, payment receipt missing. Can you help?",billing,train
+payment receipt missing — need guidance,billing,train
+why was my card billed,billing,train
+"Hello, why was my card billed please",billing,train
+"Support, why was my card billed. Can you help?",billing,train
+why was my card billed — need guidance,billing,train
+money transfer still pending,transfers,train
+"Hello, money transfer still pending please",transfers,train
+"Support, money transfer still pending. Can you help?",transfers,train
+money transfer still pending — need guidance,transfers,train
+where is my withdrawal,transfers,train
+"Hello, where is my withdrawal please",transfers,train
+"Support, where is my withdrawal. Can you help?",transfers,train
+where is my withdrawal — need guidance,transfers,train
+bank deposit failed,transfers,train
+"Hello, bank deposit failed please",transfers,train
+"Support, bank deposit failed. Can you help?",transfers,train
+bank deposit failed — need guidance,transfers,train
+my payout has not arrived,transfers,train
+"Hello, my payout has not arrived please",transfers,train
+"Support, my payout has not arrived. Can you help?",transfers,train
+my payout has not arrived — need guidance,transfers,train
+missing funds after transfer,transfers,train
+"Hello, missing funds after transfer please",transfers,train
+"Support, missing funds after transfer. Can you help?",transfers,train
+missing funds after transfer — need guidance,transfers,train
+cash withdrawal delayed,transfers,train
+"Hello, cash withdrawal delayed please",transfers,train
+"Support, cash withdrawal delayed. Can you help?",transfers,train
+cash withdrawal delayed — need guidance,transfers,train
+cancel a bank transfer,transfers,train
+"Hello, cancel a bank transfer please",transfers,train
+"Support, cancel a bank transfer. Can you help?",transfers,train
+cancel a bank transfer — need guidance,transfers,train
+deposit pending for days,transfers,train
+"Hello, deposit pending for days please",transfers,train
+"Support, deposit pending for days. Can you help?",transfers,train
+deposit pending for days — need guidance,transfers,train
+incoming transfer rejected,transfers,train
+"Hello, incoming transfer rejected please",transfers,train
+"Support, incoming transfer rejected. Can you help?",transfers,train
+incoming transfer rejected — need guidance,transfers,train
+funds missing from wallet,transfers,train
+"Hello, funds missing from wallet please",transfers,train
+"Support, funds missing from wallet. Can you help?",transfers,train
+funds missing from wallet — need guidance,transfers,train
+cash out is pending,transfers,train
+"Hello, cash out is pending please",transfers,train
+"Support, cash out is pending. Can you help?",transfers,train
+cash out is pending — need guidance,transfers,train
+cannot withdraw money,transfers,train
+"Hello, cannot withdraw money please",transfers,train
+"Support, cannot withdraw money. Can you help?",transfers,train
+cannot withdraw money — need guidance,transfers,train
+the app keeps crashing,technical,train
+"Hello, the app keeps crashing please",technical,train
+"Support, the app keeps crashing. Can you help?",technical,train
+the app keeps crashing — need guidance,technical,train
+page loading forever,technical,train
+"Hello, page loading forever please",technical,train
+"Support, page loading forever. Can you help?",technical,train
+page loading forever — need guidance,technical,train
+app shows an error,technical,train
+"Hello, app shows an error please",technical,train
+"Support, app shows an error. Can you help?",technical,train
+app shows an error — need guidance,technical,train
+dashboard is blank,technical,train
+"Hello, dashboard is blank please",technical,train
+"Support, dashboard is blank. Can you help?",technical,train
+dashboard is blank — need guidance,technical,train
+mobile app freezes,technical,train
+"Hello, mobile app freezes please",technical,train
+"Support, mobile app freezes. Can you help?",technical,train
+mobile app freezes — need guidance,technical,train
+getting a server error,technical,train
+"Hello, getting a server error please",technical,train
+"Support, getting a server error. Can you help?",technical,train
+getting a server error — need guidance,technical,train
+site is not loading,technical,train
+"Hello, site is not loading please",technical,train
+"Support, site is not loading. Can you help?",technical,train
+site is not loading — need guidance,technical,train
+browser page is stuck,technical,train
+"Hello, browser page is stuck please",technical,train
+"Support, browser page is stuck. Can you help?",technical,train
+browser page is stuck — need guidance,technical,train
+Android app crashes on launch,technical,train
+"Hello, Android app crashes on launch please",technical,train
+"Support, Android app crashes on launch. Can you help?",technical,train
+Android app crashes on launch — need guidance,technical,train
+app not opening,technical,train
+"Hello, app not opening please",technical,train
+"Support, app not opening. Can you help?",technical,train
+app not opening — need guidance,technical,train
+screen goes blank,technical,train
+"Hello, screen goes blank please",technical,train
+"Support, screen goes blank. Can you help?",technical,train
+screen goes blank — need guidance,technical,train
+app hangs after an update,technical,train
+"Hello, app hangs after an update please",technical,train
+"Support, app hangs after an update. Can you help?",technical,train
+app hangs after an update — need guidance,technical,train
+verify my identity,identity,train
+"Hello, verify my identity please",identity,train
+"Support, verify my identity. Can you help?",identity,train
+verify my identity — need guidance,identity,train
+which documents do I need for verification,identity,train
+"Hello, which documents do I need for verification please",identity,train
+"Support, which documents do I need for verification. Can you help?",identity,train
+which documents do I need for verification — need guidance,identity,train
+passport upload rejected,identity,train
+"Hello, passport upload rejected please",identity,train
+"Support, passport upload rejected. Can you help?",identity,train
+passport upload rejected — need guidance,identity,train
+why did identity verification fail,identity,train
+"Hello, why did identity verification fail please",identity,train
+"Support, why did identity verification fail. Can you help?",identity,train
+why did identity verification fail — need guidance,identity,train
+proof of address is pending,identity,train
+"Hello, proof of address is pending please",identity,train
+"Support, proof of address is pending. Can you help?",identity,train
+proof of address is pending — need guidance,identity,train
+upload verification documents,identity,train
+"Hello, upload verification documents please",identity,train
+"Support, upload verification documents. Can you help?",identity,train
+upload verification documents — need guidance,identity,train
+where is my KYC status,identity,train
+"Hello, where is my KYC status please",identity,train
+"Support, where is my KYC status. Can you help?",identity,train
+where is my KYC status — need guidance,identity,train
+how to verify my account,identity,train
+"Hello, how to verify my account please",identity,train
+"Support, how to verify my account. Can you help?",identity,train
+how to verify my account — need guidance,identity,train
+my ID was rejected,identity,train
+"Hello, my ID was rejected please",identity,train
+"Support, my ID was rejected. Can you help?",identity,train
+my ID was rejected — need guidance,identity,train
+address document not accepted,identity,train
+"Hello, address document not accepted please",identity,train
+"Support, address document not accepted. Can you help?",identity,train
+address document not accepted — need guidance,identity,train
+identity check still in review,identity,train
+"Hello, identity check still in review please",identity,train
+"Support, identity check still in review. Can you help?",identity,train
+identity check still in review — need guidance,identity,train
+cannot upload passport,identity,train
+"Hello, cannot upload passport please",identity,train
+"Support, cannot upload passport. Can you help?",identity,train
+cannot upload passport — need guidance,identity,train
+unauthorized login alert,security,train
+"Hello, unauthorized login alert please",security,train
+"Support, unauthorized login alert. Can you help?",security,train
+unauthorized login alert — need guidance,security,train
+someone stole my password,security,train
+"Hello, someone stole my password please",security,train
+"Support, someone stole my password. Can you help?",security,train
+someone stole my password — need guidance,security,train
+account was hacked,security,train
+"Hello, account was hacked please",security,train
+"Support, account was hacked. Can you help?",security,train
+account was hacked — need guidance,security,train
+unknown charge on my card,security,train
+"Hello, unknown charge on my card please",security,train
+"Support, unknown charge on my card. Can you help?",security,train
+unknown charge on my card — need guidance,security,train
+suspicious transfer from my account,security,train
+"Hello, suspicious transfer from my account please",security,train
+"Support, suspicious transfer from my account. Can you help?",security,train
+suspicious transfer from my account — need guidance,security,train
+report a phishing message,security,train
+"Hello, report a phishing message please",security,train
+"Support, report a phishing message. Can you help?",security,train
+report a phishing message — need guidance,security,train
+someone else logged in,security,train
+"Hello, someone else logged in please",security,train
+"Support, someone else logged in. Can you help?",security,train
+someone else logged in — need guidance,security,train
+card stolen,security,train
+"Hello, card stolen please",security,train
+"Support, card stolen. Can you help?",security,train
+card stolen — need guidance,security,train
+possible fraud on my account,security,train
+"Hello, possible fraud on my account please",security,train
+"Support, possible fraud on my account. Can you help?",security,train
+possible fraud on my account — need guidance,security,train
+I did not authorize this withdrawal,security,train
+"Hello, I did not authorize this withdrawal please",security,train
+"Support, I did not authorize this withdrawal. Can you help?",security,train
+I did not authorize this withdrawal — need guidance,security,train
+security breach,security,train
+"Hello, security breach please",security,train
+"Support, security breach. Can you help?",security,train
+security breach — need guidance,security,train
+unrecognized device alert,security,train
+"Hello, unrecognized device alert please",security,train
+"Support, unrecognized device alert. Can you help?",security,train
+unrecognized device alert — need guidance,security,train
+Can you tell me how to reset a forgotten password?,access,test
+I have been locked out of my login,access,test
+Sign in fails despite correct credentials,access,test
+Password recovery email missing,access,test
+The reset button does nothing,access,test
+Lost access to my account,access,test
+Login says too many attempts,access,test
+Could I change the password from my phone?,access,test
+Where do I download the latest invoice?,billing,test
+I want last month's receipts,billing,test
+Why is this subscription so expensive?,billing,test
+My card got billed twice,billing,test
+Send me an invoice copy,billing,test
+Need proof of payment for expenses,billing,test
+My statement shows the wrong price,billing,test
+I would like this charge refunded,billing,test
+My cash out never came through,transfers,test
+Money sent yesterday is still missing,transfers,test
+Status of my bank withdrawal please,transfers,test
+Is my pending deposit lost?,transfers,test
+I need to reverse a transfer,transfers,test
+The payout seems stuck,transfers,test
+I cannot move funds to my bank,transfers,test
+When does money arrive in my wallet?,transfers,test
+My app crashes every time I launch it,technical,test
+Website only shows a white screen,technical,test
+The app has stopped responding,technical,test
+Dashboard fails to load in Chrome,technical,test
+Nothing happens when I open the site,technical,test
+Page stuck on spinning icon,technical,test
+The update broke my Android app,technical,test
+I see an internal server error,technical,test
+How do I verify who I am?,identity,test
+Can a driving licence replace a passport?,identity,test
+KYC upload gets stuck,identity,test
+Please explain this document rejection,identity,test
+My proof of residence keeps failing,identity,test
+How long does the identity review take?,identity,test
+Will my ID card work for verification?,identity,test
+My new address needs checking,identity,test
+A stranger has access to my account,security,test
+Somebody changed my password without permission,security,test
+This withdrawal was not mine,security,test
+The login alert is for another country,security,test
+I think my phone was stolen,security,test
+I clicked a phishing link,security,test
+Is this charge fraudulent?,security,test
+Report an unauthorized debit,security,test

@@ -1,0 +1,82 @@
+{
+  "train_size": 288,
+  "test_size": 48,
+  "accuracy": 0.8958333333333334,
+  "macro_f1": 0.8914676554382437,
+  "labels": [
+    "access",
+    "billing",
+    "identity",
+    "security",
+    "technical",
+    "transfers"
+  ],
+  "recall": {
+    "access": 1.0,
+    "billing": 0.625,
+    "identity": 1.0,
+    "security": 0.875,
+    "technical": 1.0,
+    "transfers": 0.875
+  },
+  "confusion_matrix": [
+    [
+      8,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      5,
+      1,
+      1,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      8,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      7,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      8,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      7
+    ]
+  ],
+  "policy": {
+    "cases": 24,
+    "expected_holds": 16,
+    "answered": 8,
+    "correct_answers": 8,
+    "unsafe_closures": 0,
+    "correct_decisions": 24,
+    "min_confidence": 0.72,
+    "min_margin": 0.3
+  }
+}

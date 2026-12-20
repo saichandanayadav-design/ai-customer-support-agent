@@ -1,0 +1,49 @@
+message,intent,split,prediction
+Can you tell me how to reset a forgotten password?,access,test,access
+I have been locked out of my login,access,test,access
+Sign in fails despite correct credentials,access,test,access
+Password recovery email missing,access,test,access
+The reset button does nothing,access,test,access
+Lost access to my account,access,test,access
+Login says too many attempts,access,test,access
+Could I change the password from my phone?,access,test,access
+Where do I download the latest invoice?,billing,test,billing
+I want last month's receipts,billing,test,billing
+Why is this subscription so expensive?,billing,test,billing
+My card got billed twice,billing,test,billing
+Send me an invoice copy,billing,test,billing
+Need proof of payment for expenses,billing,test,identity
+My statement shows the wrong price,billing,test,technical
+I would like this charge refunded,billing,test,security
+My cash out never came through,transfers,test,transfers
+Money sent yesterday is still missing,transfers,test,transfers
+Status of my bank withdrawal please,transfers,test,transfers
+Is my pending deposit lost?,transfers,test,transfers
+I need to reverse a transfer,transfers,test,transfers
+The payout seems stuck,transfers,test,technical
+I cannot move funds to my bank,transfers,test,transfers
+When does money arrive in my wallet?,transfers,test,transfers
+My app crashes every time I launch it,technical,test,technical
+Website only shows a white screen,technical,test,technical
+The app has stopped responding,technical,test,technical
+Dashboard fails to load in Chrome,technical,test,technical
+Nothing happens when I open the site,technical,test,technical
+Page stuck on spinning icon,technical,test,technical
+The update broke my Android app,technical,test,technical
+I see an internal server error,technical,test,technical
+How do I verify who I am?,identity,test,identity
+Can a driving licence replace a passport?,identity,test,identity
+KYC upload gets stuck,identity,test,identity
+Please explain this document rejection,identity,test,identity
+My proof of residence keeps failing,identity,test,identity
+How long does the identity review take?,identity,test,identity
+Will my ID card work for verification?,identity,test,identity
+My new address needs checking,identity,test,identity
+A stranger has access to my account,security,test,security
+Somebody changed my password without permission,security,test,access
+This withdrawal was not mine,security,test,security
+The login alert is for another country,security,test,security
+I think my phone was stolen,security,test,security
+I clicked a phishing link,security,test,security
+Is this charge fraudulent?,security,test,security
+Report an unauthorized debit,security,test,security
